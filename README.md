@@ -33,6 +33,7 @@ Authentication and AAA platform for ISP networks:
 - Session control and account validation
 - Integration with billing systems
 - Policy enforcement for network access
+- A C language software, built from ground up to a fully functioning radius server.
 
 
 ### VisionDNS
