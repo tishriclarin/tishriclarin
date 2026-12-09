@@ -105,3 +105,10 @@ The goal is to build a fully integrated infrastructure stack capable of supporti
 - Automated billing and provisioning
 - Secure network access control
 - Distributed media and IPTV services
+
+
+## Independent mail infrastructure
+
+- [Hermes Express Mail (HEM)](https://github.com/tishriclarin/hermes-express-mail) — security-first native email client.
+- [Hermes Express Mail Server (HEMS)](https://github.com/tishriclarin/hems) — verified Stalwart fork, independent Rust-first mail infrastructure; audit and integration pending.
+- [HEMS development page](https://tishriclarin.github.io/hems/) · [VSS-IT portfolio](https://tishriclarin.github.io/)
